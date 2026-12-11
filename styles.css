@@ -1,0 +1,82 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 10px;
+  background: linear-gradient(170deg, #0891b2 50%, white 50%);
+  font-family: "Playfair Display", Roboto, Helvetica;
+  line-height: 1.5;
+}
+
+/* ============== GENERIC ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+}
+
+h2 {
+  font-weight: 500;
+  font-size: 30px;
+}
+
+/* ============== HEADER ================= */
+
+header {
+  display: flex;
+}
+
+header > section {
+  max-width: 600px;
+  align-self: center;
+  padding: 20px;
+  box-shadow: 2px 2px 10px rgb(138, 138, 138);
+  background-color: white;
+}
+
+header > section h2 {
+  margin-bottom: 20px;
+}
+
+header > section p {
+  margin-bottom: 40px;
+}
+
+header ul {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+header ul img {
+  width: 25px;
+}
+
+.img-wrapper {
+  position: relative;
+  margin-right: -5px;
+}
+
+.img-wrapper > img {
+  width: 100%;
+  max-width: 400px;
+}
+
+.img-wrapper > h1 {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  color: white;
+  text-align: center;
+  letter-spacing: 1.5px;
+  font-weight: normal;
+  font-size: 40px;
+}
+
+/* ======================================== */
