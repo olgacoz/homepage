@@ -1,17 +1,21 @@
+:root {
+  --theme-color: #0891b2;
+}
+
 body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 30px 20px;
-  background: linear-gradient(170deg, #0891b2 600px, white 600px);
-  font-family: "Playfair Display", Roboto, Helvetica;
+  background: linear-gradient(170deg, var(--theme-color) 600px, white 600px);
+  font-family: "Playfair Display", Roboto, sans-serif;
   line-height: 1.5;
 }
 
 /* ============== COMMON ================= */
-
-* {
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -31,8 +35,27 @@ h2 {
 }
 
 header,
-main {
+main,
+.footer-content {
+  max-width: 1000px;
+}
+
+header,
+main,
+footer,
+.footer-content {
   width: 100%;
+}
+
+header,
+main,
+.footer-content {
+  padding: 30px;
+}
+
+header,
+main {
+  margin-bottom: 40px;
 }
 
 header > section,
@@ -49,8 +72,6 @@ header ul,
 
 header {
   display: flex;
-  margin-bottom: 100px;
-  max-width: 1000px;
 }
 
 header > section {
@@ -135,6 +156,67 @@ main > .projects-grid {
   padding: 10px 20px;
 }
 
-main {
-  max-width: 1200px;
+/* ============== FOOTER ================= */
+footer {
+  background-color: var(--theme-color);
+  font-family: Roboto, sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.contact-info h2,
+.contact-info address {
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  margin-bottom: 25px;
+}
+
+.contact-info a[href^="mailto"] {
+  display: inline-flex;
+  align-items: center;
+  color: white;
+  font-style: normal;
+  text-decoration: none;
+}
+
+.contact-info a[href^="mailto"]::before {
+  content: "";
+  width: 20px;
+  height: 20px;
+  margin-right: 6px;
+  background-image: url("assets/icons/email.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+.contact-info ul {
+  display: flex;
+  gap: 20px;
+}
+
+.contact-info ul img {
+  width: 30px;
+  height: 30px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-content > img {
+  min-width: 0;
+  max-width: 600px;
+  max-height: 500px;
+  object-fit: cover;
 }
