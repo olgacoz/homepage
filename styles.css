@@ -218,5 +218,6 @@ footer {
   min-width: 0;
   max-width: 600px;
   max-height: 500px;
+  width: 100%;
   object-fit: cover;
 }
