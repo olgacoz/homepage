@@ -119,6 +119,7 @@ header ul img {
 .img-wrapper {
   position: relative;
   box-shadow: 0 0 3px var(--shadow-color);
+  align-self: center;
 }
 
 .img-wrapper > img {
