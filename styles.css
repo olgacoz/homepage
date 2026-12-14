@@ -44,7 +44,7 @@ h3 {
 }
 
 h2 {
-  font-size: 30px;
+  font-size: 32px;
 }
 
 h3 {
@@ -269,10 +269,9 @@ footer {
 
   .img-wrapper > h1 {
     top: 80px;
-    left: 350px;
+    left: 340px;
     bottom: auto;
     width: max-content;
-    font-size: 32px;
   }
 
   .footer-content > img {
@@ -292,4 +291,75 @@ footer {
 
 /* ============== MOBILE ================= */
 @media (width < 768px) {
+  body {
+    background: linear-gradient(164deg, var(--theme-color) 330px, white 330px);
+  }
+
+  h2,
+  h3 {
+    text-align: center;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 0;
+  }
+
+  header > section {
+    box-shadow: none;
+    background: none;
+  }
+
+  header ul {
+    justify-content: center;
+  }
+
+  header ul img {
+    width: 30px;
+    height: 30px;
+  }
+
+  header > section p {
+    margin-bottom: 10px;
+  }
+
+  .img-wrapper > img {
+    width: 100%;
+  }
+
+  main > .projects-grid {
+    grid-template-columns: minmax(0, 500px);
+    justify-content: center;
+    gap: 20px;
+  }
+
+  main > h2 {
+    margin-bottom: 20px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    gap: 40px;
+    padding: 30px 0 0;
+  }
+
+  .contact-info {
+    align-self: center;
+  }
+
+  .contact-info ul {
+    justify-content: center;
+  }
+
+  .contact-info ul img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .footer-content > img {
+    width: 100%;
+    max-width: none;
+    height: 500px;
+  }
 }
